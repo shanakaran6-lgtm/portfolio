@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golden Crumb Bakery | Fresh Bread &amp; Pastries Baked Daily</title>
+<meta name="description" content="Golden Crumb Bakery: fresh bread, pastries and coffee baked every morning. Visit us, call ahead, or order for your next event.">
+<style>
+  :root {
+    --cream: #fdf6ec;
+    --brown: #5a3a22;
+    --caramel: #c98a3d;
+    --dark: #2f1e12;
+    --white: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  header.hero {
+    background: var(--brown);
+    color: var(--cream);
+    text-align: center;
+    padding: 72px 20px 64px;
+  }
+  .hero .tag {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    color: #e8c890;
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-size: 2.4rem;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+  .hero p {
+    max-width: 540px;
+    margin: 0 auto 28px;
+    font-size: 1.1rem;
+  }
+  .btn {
+    display: inline-block;
+    background: var(--caramel);
+    color: var(--white);
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding: 14px 30px;
+    border-radius: 6px;
+    font-size: 1rem;
+  }
+  .btn:hover, .btn:focus { background: #b07630; }
+  section { padding: 52px 0; }
+  h2 {
+    font-size: 1.7rem;
+    color: var(--brown);
+    margin-bottom: 18px;
+    text-align: center;
+  }
+  .about p { max-width: 640px; margin: 0 auto 12px; text-align: center; }
+  .menu { background: var(--white); }
+  .menu ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 24px;
+  }
+  .menu li {
+    border: 1px solid #ecdcc4;
+    border-radius: 8px;
+    padding: 16px 18px;
+    background: var(--cream);
+  }
+  .menu li strong { display: block; color: var(--brown); font-size: 1.05rem; }
+  .menu li span { font-size: 0.95rem; }
+  .menu li em {
+    display: block;
+    margin-top: 6px;
+    font-style: normal;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: var(--caramel);
+  }
+  .hours table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 380px;
+  }
+  .hours td {
+    padding: 8px 4px;
+    border-bottom: 1px dashed #d9c4a2;
+  }
+  .hours td:last-child { text-align: right; }
+  .cta {
+    background: var(--brown);
+    color: var(--cream);
+    text-align: center;
+  }
+  .cta h2 { color: var(--cream); }
+  .cta p { margin-bottom: 22px; }
+  .cta .details { margin-top: 20px; font-size: 0.95rem; color: #e8c890; }
+  footer {
+    text-align: center;
+    padding: 22px 20px;
+    font-size: 0.85rem;
+    color: #7a6450;
+  }
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 1.8rem; }
+    .hero { padding: 52px 20px 48px; }
+    .menu ul { grid-template-columns: 1fr; }
+    section { padding: 40px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="tag">Neighbourhood Bakery &amp; Cafe</div>
+    <h1>Fresh Bread &amp; Pastries, Baked Every Morning</h1>
+    <p>Made from scratch with simple ingredients, right in the heart of [Your Town]. Stop by for a warm loaf and a good cup of coffee.</p>
+    <a class="btn" href="#contact">Order or Get in Touch</a>
+  </div>
+</header>
+
+<section class="about">
+  <div class="wrap">
+    <h2>About Us</h2>
+    <p>Golden Crumb Bakery is a small, family-run bakery. We start before sunrise so that every loaf, croissant and cookie is fresh when you walk in the door.</p>
+    <p>We bake in small batches, use local ingredients when we can, and love knowing our regulars by name. Replace this text with your own story.</p>
+  </div>
+</section>
+
+<section class="menu">
+  <div class="wrap">
+    <h2>Menu Highlights</h2>
+    <ul>
+      <li><strong>Country Sourdough</strong><span>Crusty outside, soft and tangy inside.</span><em>$7.00</em></li>
+      <li><strong>Butter Croissant</strong><span>Flaky, golden and baked fresh daily.</span><em>$3.50</em></li>
+      <li><strong>Cinnamon Roll</strong><span>Warm, gooey and topped with cream icing.</span><em>$4.25</em></li>
+      <li><strong>Chocolate Chip Cookie</strong><span>Big, chewy and loaded with chocolate.</span><em>$2.75</em></li>
+      <li><strong>Seasonal Fruit Tart</strong><span>Buttery shell with vanilla custard.</span><em>$5.50</em></li>
+      <li><strong>Fresh Brewed Coffee</strong><span>The perfect partner for any pastry.</span><em>$2.50</em></li>
+    </ul>
+  </div>
+</section>
+
+<section class="hours">
+  <div class="wrap">
+    <h2>Opening Hours</h2>
+    <table>
+      <tr><td>Monday &ndash; Friday</td><td>[7:00 am &ndash; 6:00 pm]</td></tr>
+      <tr><td>Saturday</td><td>[8:00 am &ndash; 5:00 pm]</td></tr>
+      <tr><td>Sunday</td><td>[8:00 am &ndash; 2:00 pm]</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <h2>Say Hello</h2>
+    <p>Questions, custom cakes or catering for your next event? Call or email us and we will get back to you quickly.</p>
+    <a class="btn" href="tel:+15550100000">Call [555-010-0000]</a>
+    <p class="details">[123 Main Street, Your Town] &middot; <a href="mailto:hello@example.com" style="color:#e8c890;">hello@example.com</a></p>
+  </div>
+</section>
+
+<footer>
+  &copy; Golden Crumb Bakery. All rights reserved.
+</footer>
+
+</body>
+</html>
